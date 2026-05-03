@@ -13,4 +13,8 @@ My current stack and technologies that I use most are JavaScript, React, Express
 
 I have some of my favorite project's I've done pinned below!
 
+Currently working on: [Schublade, File Uploader/sharer](https://github.com/SapphicBear/Schublade)!
+
+---
+
 #### If you want to contact me, shoot me an email at `victoria-taylor-anne.fritz@protonmail.com`
