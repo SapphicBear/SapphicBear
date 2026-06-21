@@ -13,7 +13,7 @@ My current stack and technologies that I use most are JavaScript, React, Express
 
 I have some of my favorite project's I've done pinned below!
 
-Currently working on: [Blog API, a REST API for blogs!](https://github.com/SapphicBear/Blog-API)!
+Currently working on: [Blog API, a REST API for blogs!](https://github.com/SapphicBear/Blog-API)
 
 ---
 
