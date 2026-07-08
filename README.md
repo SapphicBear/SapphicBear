@@ -15,6 +15,8 @@ I have some of my favorite project's I've done pinned below!
 
 Currently working on: [Blog API, a REST API for blogs!](https://github.com/SapphicBear/Blog-API)
 
+*I will never use genAI for anything ever. None of projects will ever be made with it, and it is not used during research. Fuck genAi.*
+
 ---
 
 #### If you want to contact me, shoot me an email at `victoria-taylor-anne.fritz@protonmail.com`
